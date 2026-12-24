@@ -9,7 +9,7 @@
   <a href="https://storybook.javiercardona.dev"><img src="https://img.shields.io/badge/Storybook-Design%20System-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook"/></a>
 </p>
 
-<p align="center"><b>9+ años</b> construyendo software · <b>18 proyectos</b> para marcas en <b>6 países</b> · <b>18 microservicios</b> en producción · <b>5 módulos open source</b></p>
+<p align="center"><b>9+ años</b> construyendo software · <b>18 proyectos</b> para marcas en <b>6 países</b> · <b>18 microservicios</b> en producción · <b>12 apps de Shopify</b></p>
 
 ---
 
@@ -27,36 +27,40 @@ al microservicio, del CI/CD al despliegue self-hosted.
 
 ## 🛠️ Stack tecnológico
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+| Área | Tecnologías |
+|------|-------------|
+| **Lenguajes** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white) |
+| **Datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| **Nube y entrega** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white) |
+| **IA y automatización** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
+| **Comercio y pagos** | ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) |
+| **Pruebas** | ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) |
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+## 🚢 Productos
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-LLMs%20locales-000000?style=flat-square&logo=ollama&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+| Producto | Qué es |
+|----------|--------|
+| 📈 **[Asterholm](https://asterholm.com)** | SaaS que reúne tus inversiones de más de 40 brókers y muestra la rentabilidad real |
+| 🧩 **[Clairmere](https://clairmere.com)** | Doce apps de Shopify para tiendas de Colombia y Latinoamérica |
+| 🛒 **Commerce Platform** | Tiendas por nicho instaladas en el servidor de cada cliente, con cotizador 3D |
+| 🤖 **[Finanzas con IA](https://javiercardona.dev/blog/agente-ia-finanzas-personales)** | Clasifica los gastos que llegan al correo con un modelo local |
+| 🎨 **[Design System](https://storybook.javiercardona.dev)** | Componentes compartidos entre los microfrontends |
 
-## 📦 Open source
+![Lo que construyo y opero](./ecosistema.svg)
 
-Módulos de NestJS listos para producción, con una sola API para varios proveedores:
+## 📦 Módulos de NestJS
+
+Una sola API para varios proveedores. Los uso en mis propios productos:
 
 | Módulo | Qué resuelve |
 |--------|--------------|
-| **[nestjs-latam-payments](https://github.com/JavierCardonadev/nestjs-latam-payments)** | Pagos con Wompi, Mercado Pago, PayU, Stripe y PayPal: checkout, webhooks verificados, reembolsos y suscripciones |
-| **[nestjs-einvoicing](https://github.com/JavierCardonadev/nestjs-einvoicing)** | Facturación electrónica en Colombia (DIAN), México (SAT), Perú (SUNAT) y Chile (SII) |
-| **[nestjs-shipping](https://github.com/JavierCardonadev/nestjs-shipping)** | Tarifas, guías y rastreo con Envia.com y Shippo |
-| **[nestjs-whatsapp](https://github.com/JavierCardonadev/nestjs-whatsapp)** | WhatsApp Cloud API: mensajes, plantillas, medios y webhooks |
-| **[nestjs-intl-validators](https://github.com/JavierCardonadev/nestjs-intl-validators)** | Validación de documentos de identidad, NIT/RUT/RFC y teléfonos de muchos países |
+| **nestjs-latam-payments** | Pagos con Wompi, Mercado Pago, PayU, Stripe y PayPal: checkout, webhooks verificados, reembolsos y suscripciones |
+| **nestjs-einvoicing** | Facturación electrónica en Colombia (DIAN), México (SAT), Perú (SUNAT) y Chile (SII) |
+| **nestjs-shipping** | Tarifas, guías y rastreo con Envia.com y Shippo |
+| **nestjs-whatsapp** | WhatsApp Cloud API: mensajes, plantillas, medios y webhooks |
+| **nestjs-intl-validators** | Documentos de identidad, tributarios y teléfonos de más de 90 países |
 
 ## ✍️ Blog
 
@@ -66,35 +70,17 @@ Módulos de NestJS listos para producción, con una sola API para varios proveed
 
 ## 🏗️ Mi portafolio es una plataforma completa
 
-No es una colección de demos sueltos: es un sistema real, con **~18 microservicios**,
+No es una colección de demos sueltos: es un sistema real, con **18 microservicios**,
 microfrontends independientes y despliegue automatizado.
 
-![Arquitectura del portafolio](./diagrama_portafolio_arquitectura.svg)
+![Arquitectura del portafolio](./arquitectura-portafolio.svg)
 
 - **Frontend (Single SPA):** `portfolio-root` orquesta microfrontends independientes
   (header, home, admin, auth, payment…), desplegables por separado.
 - **Backend (NestJS):** `portfolio-commons` aporta utilidades transversales a todos los
   servicios (auth, users, billing, payment, files, email, agents, webhooks…).
-- **Infra:** Cloudflare Tunnel con enrutamiento por path, PostgreSQL, Redis y Docker,
+- **Infra:** Cloudflare Tunnel con enrutamiento por path, MySQL, Redis y Docker,
   con CI/CD automatizado vía `repository_dispatch`.
-
-## 🌐 Organizaciones del portafolio
-
-| Organización | Contenido |
-|--------------|-----------|
-| 🎨 **[JCDevPortfolio](https://github.com/JCDevPortfolio)** | Microfrontends (Single SPA) — la capa de frontend |
-| ⚙️ **[JCDevPortfolio-Back](https://github.com/JCDevPortfolio-Back)** | Microservicios (NestJS) — el backend |
-
-## 📌 Proyectos destacados
-
-- 🤖 **[Agente de IA para finanzas personales](https://javiercardona.dev/blog/agente-ia-finanzas-personales)** —
-  clasifica los gastos que llegan por correo con un LLM local (Ollama + n8n + PostgreSQL) y alimenta una app en NestJS y React.
-- 🛒 **Plataforma e-commerce autoinstalable** —
-  tienda por nicho con licencias firmadas, pagos con Stripe, cotizador de impresión 3D, plugins y webhooks.
-- 💳 **Plataforma de microservicios con facturación Stripe** —
-  webhooks en producción y manejo centralizado de errores.
-- 🎨 **[Design System / Storybook](https://storybook.javiercardona.dev)** —
-  sistema de diseño compartido entre los microfrontends.
 
 ## 📫 ¿Hablamos?
 
